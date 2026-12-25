@@ -1,0 +1,12 @@
+﻿@page "/renthub"
+@using BL
+@using DL.Model
+@rendermode InteractiveServer
+@inject NavigationManager NavigationManager
+@inject RentalService RentalService
+
+<h3>RentHub</h3>
+
+@code {
+    List<Rental> rentals = new List<Rental>();
+}

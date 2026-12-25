@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="baza.txt" />
+  </Folder>
+  <Project Path="../BL/BL.csproj" />
+  <Project Path="../DL/DL.csproj" />
+  <Project Path="WebAplikacija.csproj" />
+</Solution>
